@@ -8,9 +8,9 @@
 ![](https://komarev.com/ghpvc/?username=MahmoodHashem&color=brightgreen)
 
 
-- 👋 Hi, I’m Mahmood Hashemi from Herat, Afghanistan
-- 👀 I’m interested in Mobile and Web development 
-- 🌱 I’m currently learning Web development
+- 👋 Hi, I’m Mahmood Hashemi 
+- 👀 I’m interested in Mobile and Web development - React , React native 
+- 🌱 I’m currently RAG
 - 💞️ I’m looking to collaborate on with who wants help in thier projects
 
 ### Porfolio
@@ -65,29 +65,6 @@
 <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoodHashem&layout=compact&theme=algolia&hide_border=true&&langs_count=10" />
 
 ---
-
-### Top Repositories
-
-
-<a href="hhttps://github.com/MahmoodHashem/Mentor-Challanges">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MahmoodHashem&repo=Mentor-Challanges&theme=algolia" />
-</a>
-<a href="https://github.com/MahmoodHashem/JavaScript-Projects">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MahmoodHashem&repo=JavaScript-Projects&theme=algolia" />
-</a>
-<a href="https://github.com/MahmoodHashem/Leetcode">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MahmoodHashem&repo=Leetcode&theme=algolia" />
-</a>
-<a href="https://github.com/MahmoodHashem/The_Odin_Projects">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MahmoodHashem&repo=The_Odin_Projects&theme=algolia" />
-</a>
-<a href="https://github.com/MahmoodHashem/100devs">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MahmoodHashem&repo=100devs&theme=algolia" />
-</a>
-<a href="https://github.com/MahmoodHashem/Exercism">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MahmoodHashem&repo=Exercism&theme=algolia" />
-</a>
-
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
